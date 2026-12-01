@@ -1,0 +1,10 @@
+{
+  "name": "rt-mint",
+  "version": "1.0.0",
+  "main": "main.js",
+  "type": "commonjs",
+  "dependencies": {
+    "apify": "^3.2.0",
+    "puppeteer": "^23.0.0"
+  }
+}
