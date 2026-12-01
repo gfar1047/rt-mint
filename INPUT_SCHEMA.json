@@ -1,0 +1,16 @@
+{
+  "title": "rt-mint",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "title": "query",
+      "default": "weather"
+    },
+    "clickShare": {
+      "type": "boolean",
+      "title": "clickShare",
+      "default": true
+    }
+  }
+}
